@@ -16,7 +16,7 @@ export function HeroSection() {
     <section className="relative min-h-[600px] flex items-center justify-center overflow-hidden">
       {/* Background image */}
       <Image
-        src="/images/OIP.webp"
+        src="/images/Workshop-logo-backround.png"
         alt="Workshop background"
         fill
         className="absolute inset-0 object-cover"

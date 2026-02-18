@@ -24,7 +24,7 @@ export function WorkshopSchoolSection() {
                 : "opacity-0 -translate-x-16"
             }`}
           >
-            <div className="relative">
+            <div className="relative" style={{ backgroundImage: 'url(/images/Workshop-logo-backround.png)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
               <Image
                 src="/images/workshop two.webp"
                 alt="Students at The Workshop School working in a workshop environment"
